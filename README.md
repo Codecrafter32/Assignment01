@@ -9,3 +9,4 @@ Approach: Modulo check + Median optimization
 Normalize values by K and minimize operations using median
 Time Complexity: O(N log N)
 Tested locally with sample inputs for both.,.
+...
